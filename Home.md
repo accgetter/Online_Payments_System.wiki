@@ -9,7 +9,7 @@
 
 ## 1. 入門
 まずは以下のページを読んでおくとよい。<br>
-[決済代行会社の選びかた ～5分でわかる決済代行～ by GMO PW](https://www.gmo-pg.com/service/kessai/)
+[決済代行会社の選びかた ～5分でわかる決済代行～ by GMO PG](https://www.gmo-pg.com/service/kessai/)
 
 ### 1-1. 選定時の判断基準
 * セキュリティ
